@@ -30,9 +30,38 @@ $ npm run dev
 $ rm components/Logo.vue components/VuetifyLogo.vue layouts/defau
 lt.vue pages/index.vue pages/inspire.vue
 ```
+layouts/default.vue
+```vue
+<template>
+  <div id="app">
+    <nuxt />
+  </div>
+</template>
 ```
-$ touch layouts/default.vue
+
+pages/index.vue
+```vue
+<template>
+  <div>
+    Index
+  </div>
+</template>
 ```
+
+pages/page1.vue
+```vue
+<template>
+  <div>
+    Page1
+  </div>
+</template>
 ```
-$ touch pages/index.vue
+
+pages/page2/index.vue
+```vue
+<template>
+  <div>
+    Page2
+  </div>
+</template>
 ```
