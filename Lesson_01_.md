@@ -30,6 +30,10 @@ $ npm run dev
 $ rm components/Logo.vue components/VuetifyLogo.vue layouts/defau
 lt.vue pages/index.vue pages/inspire.vue
 ```
+
+[Free Nuxt.js Tutorial](https://medium.com/vue-mastery/free-nuxt-js-tutorial-creating-an-app-1a531bc6045)
+![](https://cdn-images-1.medium.com/max/800/0*OoR8J9bswCpE6WWU.jpg)
+
 layouts/default.vue
 ```vue
 <template>
