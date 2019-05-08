@@ -1,0 +1,25 @@
+## コマンドを
+```
+$ npx create-nuxt-app ＜you-project-name＞
+```
+
+## 質問に回答
+```
+? Project name                  => エンター
+? Project description           => エンター
+? Use a custom server framework => none
+? Choose features to install    => Progressive Web App (PWA) Support
+? Use a custom UI framework     => ●vuetify
+? Use a custom test framework   => none
+? Choose rendering mode         => Universal
+? Author name                   => エンター
+? Choose a package manager      => npm
+```
+
+## 構築が完了すると起動の仕方が表示されるので、実行してみる
+```
+$ cd ＜you-project-name＞
+$ npm run dev
+```
+
+## `http://localhost:3000/`に接続して以下の画面が表示されればOK、`conlrol+c`でサーバを停止する
