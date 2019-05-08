@@ -23,3 +23,16 @@ $ npm run dev
 ```
 
 ## `http://localhost:3000/`に接続して以下の画面が表示されればOK、`conlrol+c`でサーバを停止する
+
+
+## テンプレートと作られた不要なファイルを削除する
+```
+$ rm components/Logo.vue components/VuetifyLogo.vue layouts/defau
+lt.vue pages/index.vue pages/inspire.vue
+```
+```
+$ touch layouts/default.vue
+```
+```
+$ touch pages/index.vue
+```
