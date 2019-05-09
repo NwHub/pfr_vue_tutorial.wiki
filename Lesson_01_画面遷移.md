@@ -29,7 +29,7 @@ $ npm run dev
 
 `http://localhost:3000/`に接続して以下の画面が表示されればOKです。  
 `conlrol+c`でサーバを停止しましょう。  
-！画像
+![](https://github.com/NwHub/pfr_vue_tutorial/blob/master/img/lesson_01/prf_vue_lesson_010.png)
 
 ## Nuxt.jsの画面構成について
 それはここで説明するには膨大すぎます。（というか当方も良く分かってない）  
@@ -87,7 +87,7 @@ Nuxt.js(Vue.js?)ではファイル名でルーティングしてくれます。�
 * http://localhost:3000/page1
 * http://localhost:3000/page2  
 
-！画像
+![](https://github.com/NwHub/pfr_vue_tutorial/blob/master/img/lesson_01/prf_vue_lesson_020.png)
 
 ## ナビゲーションバーを作ろう
 毎回URLで遷移するのも大変なので、ナビゲーションバーを作りましょう。  
@@ -126,7 +126,7 @@ Nuxt.js(Vue.js?)ではファイル名でルーティングしてくれます。�
 
 さあ、画面を確認しましょう！
 ナビゲーションバーで遷移ができればOKです！  
-！画像
+![](https://github.com/NwHub/pfr_vue_tutorial/blob/master/img/lesson_01/prf_vue_lesson_030.png)
 
 サーバーを再起動しなくても、変更が反映されたことに気づいたでしょうか？  
 基本的に立上げっぱなしで開発ができます、便利ですね！  
@@ -162,6 +162,7 @@ Nuxt.js(Vue.js?)ではファイル名でルーティングしてくれます。�
 ```
 
 画面を確認してみましょう。中々いいですね。  
+![](https://github.com/NwHub/pfr_vue_tutorial/blob/master/img/lesson_01/prf_vue_lesson_040.png)
 次はページの文字のスタイルを変えてみます。  
 
 **pages/index.vue**
@@ -190,6 +191,8 @@ Nuxt.js(Vue.js?)ではファイル名でルーティングしてくれます。�
 ```
 
 アクセスしてみましょう、見違えましたね！  
+![](https://github.com/NwHub/pfr_vue_tutorial/blob/master/img/lesson_01/prf_vue_lesson_050.png)  
+
 ここまでソースを以下に上げておきます。  
 [Lesson_01/prf_vue_lesson](https://github.com/NwHub/pfr_vue_tutorial/tree/master/Lesson_01/prf_vue_lesson)
 
