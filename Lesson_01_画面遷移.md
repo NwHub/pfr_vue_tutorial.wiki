@@ -1,9 +1,11 @@
-## コマンドを
+## プロジェクトのskeleton（骨組み）を作成
+以下のコマンドを実行します。
 ```
 $ npx create-nuxt-app ＜you-project-name＞
 ```
 
-## 質問に回答
+いろいろ聞いてくるので答えましょう。  
+基本的ににはデフォルトでいいです、**ただし、`Use a custom UI framework`だけは`vuetify`にしてください。**
 ```
 ? Project name                  => エンター
 ? Project description           => エンター
@@ -16,26 +18,33 @@ $ npx create-nuxt-app ＜you-project-name＞
 ? Choose a package manager      => npm
 ```
 
-## 構築が完了すると起動の仕方が表示されるので、実行してみる
+構築が完了すると起動の仕方が表示されるので、実行してみましょう。
 ```
 $ cd ＜you-project-name＞
 $ npm run dev
 ```
 
-## `http://localhost:3000/`に接続して以下の画面が表示されればOK、`conlrol+c`でサーバを停止する
+`http://localhost:3000/`に接続して以下の画面が表示されればOKです。  
+`conlrol+c`でサーバを停止しましょう。  
+！画像
+
+## Nuxt.jsの画面構成について
+それはここで説明するには膨大すぎます。（というか当方も良く分かってない）  
+英語のページですが、かなり端的に説明されている画像がありました。（[Free Nuxt.js Tutorial — Vue Mastery Course](https://medium.com/vue-mastery/free-nuxt-js-tutorial-creating-an-app-1a531bc6045)）  
+とりあえずこの画像を理解して貰えばよいです。  
+[Free Nuxt.js Tutorial](https://medium.com/vue-mastery/free-nuxt-js-tutorial-creating-an-app-1a531bc6045)
+![](https://cdn-images-1.medium.com/max/800/0*OoR8J9bswCpE6WWU.jpg)
 
 
-## テンプレートと作られた不要なファイルを削除する
+## 画面を作ってみよう
+では早速作りましょう！  
+まず、テンプレートと存在している不要なファイルを削除して綺麗にしましょう。
 ```
 $ rm components/Logo.vue components/VuetifyLogo.vue layouts/defau
 lt.vue pages/index.vue pages/inspire.vue
 ```
 
-[Free Nuxt.js Tutorial](https://medium.com/vue-mastery/free-nuxt-js-tutorial-creating-an-app-1a531bc6045)
-![](https://cdn-images-1.medium.com/max/800/0*OoR8J9bswCpE6WWU.jpg)
-
-## 画面を作ってみよう
-`layouts/default.vue`、`pages/index.vue`、`pages/page1.vue`、`pages/page2/index.vue`を作ります。  
+`layouts/default.vue`、`pages/index.vue`、`pages/page1.vue`、`pages/page2/index.vue`を新規に追加します。    
 layouts/default.vue
 ```vue
 <template>
@@ -70,10 +79,13 @@ pages/page2/index.vue
 ```
 
 `npm run dev`でサーバーを起動してアクセスしてみましょう。 
-`pages/page1.vue`、`pages/page2/index.vue`のどちらでもルーティングされることを確認してください。 
+`pages/page1.vue`、`pages/page2/index.vue`のどちらでもルーティングされることを確認してください。  
+Nuxt.js(Vue.js?)ではファイルの名前は元にルーティングしてくれます。便利ですね！
 * http://localhost:3000/
 * http://localhost:3000/page1
-* http://localhost:3000/page2
+* http://localhost:3000/page2  
+
+！画像
 
 ## ナビゲーションバーを作ろう
 毎回URLで遷移するのも大変なので、ナビゲーションバーを作りましょう。  
@@ -91,7 +103,7 @@ components\NavBar.vue
 </template>
 ```
 
-次に`layouts/default.vue`を修正し、`NavBar.vue`と紐付けを行います。
+次に`layouts/default.vue`を修正し、`NavBar.vue`と紐付けを行います。  
 layouts/default.vue
 ```vue
 <template>
@@ -111,23 +123,24 @@ layouts/default.vue
 ```
 
 さあ、画面を確認しましょう！
-ナビゲーションバーで遷移ができればOKです！
+ナビゲーションバーで遷移ができればOKです！  
+！画像
 
-サーバーを再起動しなくても、変更が反映されたことに気づいたでしょうか？
-基本的に立上げっぱなしで開発ができます、便利ですね。
+サーバーを再起動しなくても、変更が反映されたことに気づいたでしょうか？  
+基本的に立上げっぱなしで開発ができます、便利ですね！  
 
 ## vuetifyの適応
-さて、動いたのは結構ですが、画面がこれでは気分が乗りません。
-スケルトンを作成した際、vuetifyを選択したのを覚えていますか？
+さて、動いたのは結構ですが、画面がこれでは気分が乗りません。  
+スケルトンを作成した際、`vuetify`を選択したのを覚えていますか？  
 
-vuetifyはcssを使わないで画面をいい感じにできるUI Frameworkです。（他の選択肢としてはBootstrapやBulmaがあります）
-公式ページをみると中々よさそうなものが結構あります。
+`vuetify`はcssを使わないで画面をいい感じにできる`UI Framework`です。（他の選択肢としてはBootstrapやBulmaがあります）
+公式ページをみると中々よさそうなものが結構あります。 
 
-[https://vuetifyjs.com/ja/](https://vuetifyjs.com/ja/)
-
+[https://vuetifyjs.com/ja/](https://vuetifyjs.com/ja/)  
+  
 
 [これ](https://vuetifyjs.com/ja/components/toolbars)なんかいいですね、`components\NavBar.vue`に適応してみましょう。
-（サンプルところどころ違いますが、今は気にしなくていいです）
+（サンプルとは何か違いますが、今は気にしなくていいです）
 
 components\NavBar.vue
 ```vue
@@ -146,8 +159,8 @@ components\NavBar.vue
 </template>
 ```
 
-画面を確認してみましょう。中々いいですね。
-次はページの文字を変えてみます。
+画面を確認してみましょう。中々いいですね。  
+次はページの文字を変えてみます。  
 
 pages/index.vue
 ```vue
@@ -175,4 +188,7 @@ pages/page2/index.vue
 ```
 
 アクセスしてみましょう、見違えましたね！
+ここまでソースを以下に上げておきます。
+
+
 
