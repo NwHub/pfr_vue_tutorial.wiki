@@ -32,20 +32,19 @@ $ npm run dev
 それはここで説明するには膨大すぎます。（というか当方も良く分かってない）  
 英語のページですが、かなり端的に説明されている画像がありました。（[Free Nuxt.js Tutorial — Vue Mastery Course](https://medium.com/vue-mastery/free-nuxt-js-tutorial-creating-an-app-1a531bc6045)）  
 とりあえずこの画像を理解して貰えばよいです。  
-[Free Nuxt.js Tutorial](https://medium.com/vue-mastery/free-nuxt-js-tutorial-creating-an-app-1a531bc6045)
 ![](https://cdn-images-1.medium.com/max/800/0*OoR8J9bswCpE6WWU.jpg)
 
 
 ## 画面を作ってみよう
 では早速作りましょう！  
-まず、テンプレートと存在している不要なファイルを削除して綺麗にしましょう。
+まず、テンプレートとして存在している不要なファイルを削除して綺麗にしましょう。
 ```
 $ rm components/Logo.vue components/VuetifyLogo.vue layouts/defau
 lt.vue pages/index.vue pages/inspire.vue
 ```
 
 `layouts/default.vue`、`pages/index.vue`、`pages/page1.vue`、`pages/page2/index.vue`を新規に追加します。    
-layouts/default.vue
+**layouts/default.vue**
 ```vue
 <template>
   <div id="app">
@@ -53,7 +52,7 @@ layouts/default.vue
   </div>
 </template>
 ```
-pages/index.vue
+**pages/index.vue**
 ```vue
 <template>
   <div>
@@ -61,7 +60,7 @@ pages/index.vue
   </div>
 </template>
 ```
-pages/page1.vue
+**pages/page1.vue**
 ```vue
 <template>
   <div>
@@ -69,7 +68,7 @@ pages/page1.vue
   </div>
 </template>
 ```
-pages/page2/index.vue
+**pages/page2/index.vue**
 ```vue
 <template>
   <div>
@@ -80,7 +79,7 @@ pages/page2/index.vue
 
 `npm run dev`でサーバーを起動してアクセスしてみましょう。 
 `pages/page1.vue`、`pages/page2/index.vue`のどちらでもルーティングされることを確認してください。  
-Nuxt.js(Vue.js?)ではファイルの名前は元にルーティングしてくれます。便利ですね！
+Nuxt.js(Vue.js?)ではファイル名でルーティングしてくれます。便利ですね！
 * http://localhost:3000/
 * http://localhost:3000/page1
 * http://localhost:3000/page2  
@@ -91,7 +90,7 @@ Nuxt.js(Vue.js?)ではファイルの名前は元にルーティングしてく�
 毎回URLで遷移するのも大変なので、ナビゲーションバーを作りましょう。  
 まず、`components`に`NavBar.vue`を追加します。
 
-components\NavBar.vue
+**components\NavBar.vue**
 ```vue
 <template>
   <div>
@@ -104,7 +103,7 @@ components\NavBar.vue
 ```
 
 次に`layouts/default.vue`を修正し、`NavBar.vue`と紐付けを行います。  
-layouts/default.vue
+**layouts/default.vue**
 ```vue
 <template>
   <div id="app">
@@ -140,9 +139,9 @@ layouts/default.vue
   
 
 [これ](https://vuetifyjs.com/ja/components/toolbars)なんかいいですね、`components\NavBar.vue`に適応してみましょう。
-（サンプルとは何か違いますが、今は気にしなくていいです）
+（公式のサンプルとは何か違いますが、今は気にしなくていいです）
 
-components\NavBar.vue
+**components\NavBar.vue**
 ```vue
 <template>
   <v-toolbar color="cyan lighten-4">
@@ -160,9 +159,9 @@ components\NavBar.vue
 ```
 
 画面を確認してみましょう。中々いいですね。  
-次はページの文字を変えてみます。  
+次はページの文字のスタイルを変えてみます。  
 
-pages/index.vue
+**pages/index.vue**
 ```vue
 <template>
   <div class="text-xs-center display-3 font-weight-medium">
@@ -170,7 +169,7 @@ pages/index.vue
   </div>
 </template>
 ```
-pages/page1.vue
+**pages/page1.vue**
 ```vue
 <template>
   <div class="text-xs-center display-3 font-weight-medium">
@@ -178,7 +177,7 @@ pages/page1.vue
   </div>
 </template>
 ```
-pages/page2/index.vue
+**pages/page2/index.vue**
 ```vue
 <template>
   <div class="text-xs-center display-3 font-weight-medium">
@@ -187,8 +186,8 @@ pages/page2/index.vue
 </template>
 ```
 
-アクセスしてみましょう、見違えましたね！
-ここまでソースを以下に上げておきます。
-
+アクセスしてみましょう、見違えましたね！  
+ここまでソースを以下に上げておきます。  
+[Lesson_01/prf_vue_lesson](https://github.com/NwHub/pfr_vue_tutorial/tree/master/Lesson_01/prf_vue_lesson)
 
 
