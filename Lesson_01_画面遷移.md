@@ -1,3 +1,6 @@
+## 環境構築
+まず、[環境構築](https://github.com/NwHub/pfr-document/wiki)の`共通`を実施してください。
+
 ## プロジェクトのskeleton（骨組み）を作成
 以下のコマンドを実行します。
 ```
