@@ -35,7 +35,7 @@ lt.vue pages/index.vue pages/inspire.vue
 ![](https://cdn-images-1.medium.com/max/800/0*OoR8J9bswCpE6WWU.jpg)
 
 ## 画面を作ってみよう
-`layouts/default.vue`、`pages/index.vue`、`pages/page1.vue`、`pages/page2/index.vue`を作ります。
+`layouts/default.vue`、`pages/index.vue`、`pages/page1.vue`、`pages/page2/index.vue`を作ります。  
 layouts/default.vue
 ```vue
 <template>
@@ -115,3 +115,64 @@ layouts/default.vue
 
 サーバーを再起動しなくても、変更が反映されたことに気づいたでしょうか？
 基本的に立上げっぱなしで開発ができます、便利ですね。
+
+## vuetifyの適応
+さて、動いたのは結構ですが、画面がこれでは気分が乗りません。
+スケルトンを作成した際、vuetifyを選択したのを覚えていますか？
+
+vuetifyはcssを使わないで画面をいい感じにできるUI Frameworkです。（他の選択肢としてはBootstrapやBulmaがあります）
+公式ページをみると中々よさそうなものが結構あります。
+
+[https://vuetifyjs.com/ja/](https://vuetifyjs.com/ja/)
+
+
+[これ](https://vuetifyjs.com/ja/components/toolbars)なんかいいですね、`components\NavBar.vue`に適応してみましょう。
+（サンプルところどころ違いますが、今は気にしなくていいです）
+
+components\NavBar.vue
+```vue
+<template>
+  <v-toolbar color="cyan lighten-4">
+    <v-toolbar-title>
+        <nuxt-link to="/">Vue.js + Nuxt.js Tutorial</nuxt-link>
+    </v-toolbar-title>
+    <v-spacer></v-spacer>
+    <v-toolbar-items class="hidden-sm-and-down">
+      <v-btn flat nuxt-link to="/">Index</v-btn>
+      <v-btn flat nuxt-link to="/page1">Page1</v-btn>
+      <v-btn flat nuxt-link to="/page2">Page2</v-btn>
+    </v-toolbar-items>
+  </v-toolbar>
+</template>
+```
+
+画面を確認してみましょう。中々いいですね。
+次はページの文字を変えてみます。
+
+pages/index.vue
+```vue
+<template>
+  <div class="text-xs-center display-3 font-weight-medium">
+    Index
+  </div>
+</template>
+```
+pages/page1.vue
+```vue
+<template>
+  <div class="text-xs-center display-3 font-weight-medium">
+    Page1
+  </div>
+</template>
+```
+pages/page2/index.vue
+```vue
+<template>
+  <div class="text-xs-center display-3 font-weight-medium">
+    Page2
+  </div>
+</template>
+```
+
+アクセスしてみましょう、見違えましたね！
+
