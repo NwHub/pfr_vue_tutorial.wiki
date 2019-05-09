@@ -34,6 +34,8 @@ lt.vue pages/index.vue pages/inspire.vue
 [Free Nuxt.js Tutorial](https://medium.com/vue-mastery/free-nuxt-js-tutorial-creating-an-app-1a531bc6045)
 ![](https://cdn-images-1.medium.com/max/800/0*OoR8J9bswCpE6WWU.jpg)
 
+## 画面を作ってみよう
+`layouts/default.vue`、`pages/index.vue`、`pages/page1.vue`、`pages/page2/index.vue`を作ります。
 layouts/default.vue
 ```vue
 <template>
@@ -42,7 +44,6 @@ layouts/default.vue
   </div>
 </template>
 ```
-
 pages/index.vue
 ```vue
 <template>
@@ -51,7 +52,6 @@ pages/index.vue
   </div>
 </template>
 ```
-
 pages/page1.vue
 ```vue
 <template>
@@ -60,7 +60,6 @@ pages/page1.vue
   </div>
 </template>
 ```
-
 pages/page2/index.vue
 ```vue
 <template>
@@ -69,3 +68,50 @@ pages/page2/index.vue
   </div>
 </template>
 ```
+
+`npm run dev`でサーバーを起動してアクセスしてみましょう。 
+`pages/page1.vue`、`pages/page2/index.vue`のどちらでもルーティングされることを確認してください。 
+* http://localhost:3000/
+* http://localhost:3000/page1
+* http://localhost:3000/page2
+
+## ナビゲーションバーを作ろう
+毎回URLで遷移するのも大変なので、ナビゲーションバーを作りましょう。  
+まず、`components`に`NavBar.vue`を追加します。
+
+components\NavBar.vue
+```vue
+<template>
+  <div>
+    <nuxt-link to="/">Vue.js + Nuxt.js Tutorial</nuxt-link>
+    <nuxt-link to="/">Index</nuxt-link>&nbsp;|
+    <nuxt-link to="/page1">Page1</nuxt-link>&nbsp;|
+    <nuxt-link to="/page2">Page2</nuxt-link>
+  </div>
+</template>
+```
+
+次に`layouts/default.vue`を修正し、`NavBar.vue`と紐付けを行います。
+layouts/default.vue
+```vue
+<template>
+  <div id="app">
+    <nav-bar/>
+    <nuxt />
+  </div>
+</template>
+<script>
+  import NavBar from "~/components/NavBar.vue";
+  export default {
+    components: {
+      NavBar
+    }
+  }
+</script>
+```
+
+さあ、画面を確認しましょう！
+ナビゲーションバーで遷移ができればOKです！
+
+サーバーを再起動しなくても、変更が反映されたことに気づいたでしょうか？
+基本的に立上げっぱなしで開発ができます、便利ですね。
