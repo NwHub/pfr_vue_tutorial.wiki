@@ -10,7 +10,7 @@ Vuex は Vue.js アプリケーションのための 状態管理パターン + 
 
 # storeの作成
 まず、`store/index.js`を作成します。**Vuexを使用する上で、store/index.jsは必須となります**
-**store/index.js**  
+* **store/index.js**  
 ```Vue
 export const state = () => ({
   counter: 0
@@ -35,7 +35,7 @@ export const mutations = {
 そこでモジュールに分割する機能が**Nuxt.js**には用意されています。
 
 `store/todo.js`を作成しましょう。
-**store/todo.js**
+* **store/todo.js**
 ```Vue
 export const state = () => ({
   list: [
@@ -79,8 +79,10 @@ new Vuex.Store({
 特定の画面間で使用するものは`store/todo.js`のようにモジュール分割することになるでしょう。
 
 ## 画面からstoreの情報アクセスする
-`pages/index.vue`、`pages/page1.vue`、`pages/page2/index.vue`を修正します。
-**pages/index.vue**
+`pages/index.vue`、`pages/page1.vue`、`pages/page2/index.vue`を修正します。  
+追々説明しますが、`computed`は値取得系、`methods`は値操作系と思っていてください。
+　　
+* **pages/index.vue**
 ```vue
 <template>
   <div>
@@ -92,15 +94,68 @@ new Vuex.Store({
 ```vue
 <template>
   <div>
-    Page1
+    <p class="text-xs-center display-3 font-weight-medium">Index</p>
+    <br />
+    <h1>
+    <button @click="execIncrement">Count Up</button>
+    <br />
+    Nomal {{ nomal }} &nbsp; PlusOne {{ plusOne }}
+    </h1>
   </div>
 </template>
+
+<script>
+export default {
+  computed: {
+    nomal () {
+      return this.$store.state.counter
+    },
+    plusOne () {
+      return this.$store.getters.counterPlusOne
+    }
+  },
+  methods: {
+    execIncrement () {
+      this.$store.commit('increment')
+    }
+  }
+}
+</script>
 ```
 **pages/page2/index.vue**
 ```vue
 <template>
   <div>
-    Page2
+    <p class="text-xs-center display-3 font-weight-medium">Page2</p>
+    <br />
+    <h1>
+    <button @click="execIncrement_a">Count Up</button>
+    <br />
+    Nomal {{ nomal_a }} &nbsp; PlusOne {{ plusOne_a }}
+    </h1>
   </div>
+
 </template>
+
+<script>
+export default {
+  computed: {
+    // 関数名は同じ名前にしなくても良い
+    nomal_a () {
+      return this.$store.state.counter
+    },
+    plusOne_a () {
+      return this.$store.getters.counterPlusOne
+    }
+  },
+  methods: {
+    execIncrement_a () {
+      this.$store.commit('increment')
+    }
+  }
+}
+</script>
 ```
+
+`npm run dev`でサーバーを起動してアクセスしてみましょう。
+「Count Up」を押したり、ページ遷移してみてください、画面を跨いでデータが保存されていることが確認できるはずです。 
