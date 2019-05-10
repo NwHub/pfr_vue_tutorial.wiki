@@ -79,4 +79,28 @@ new Vuex.Store({
 特定の画面間で使用するものは`store/todo.js`のようにモジュール分割することになるでしょう。
 
 ## 画面からstoreの情報アクセスする
-
+`pages/index.vue`、`pages/page1.vue`、`pages/page2/index.vue`を修正します。
+**pages/index.vue**
+```vue
+<template>
+  <div>
+    Index
+  </div>
+</template>
+```
+**pages/page1.vue**
+```vue
+<template>
+  <div>
+    Page1
+  </div>
+</template>
+```
+**pages/page2/index.vue**
+```vue
+<template>
+  <div>
+    Page2
+  </div>
+</template>
+```
