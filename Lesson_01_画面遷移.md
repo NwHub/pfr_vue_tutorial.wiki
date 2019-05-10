@@ -47,7 +47,7 @@ lt.vue pages/index.vue pages/inspire.vue
 ```
 
 `layouts/default.vue`、`pages/index.vue`、`pages/page1.vue`、`pages/page2/index.vue`を新規に追加します。    
-**layouts/default.vue**
+* **layouts/default.vue**
 ```vue
 <template>
   <div id="app">
@@ -55,7 +55,7 @@ lt.vue pages/index.vue pages/inspire.vue
   </div>
 </template>
 ```
-**pages/index.vue**
+* **pages/index.vue**
 ```vue
 <template>
   <div>
@@ -63,7 +63,7 @@ lt.vue pages/index.vue pages/inspire.vue
   </div>
 </template>
 ```
-**pages/page1.vue**
+* **pages/page1.vue**
 ```vue
 <template>
   <div>
@@ -71,7 +71,7 @@ lt.vue pages/index.vue pages/inspire.vue
   </div>
 </template>
 ```
-**pages/page2/index.vue**
+* **pages/page2/index.vue**
 ```vue
 <template>
   <div>
@@ -82,7 +82,7 @@ lt.vue pages/index.vue pages/inspire.vue
 
 `npm run dev`でサーバーを起動してアクセスしてみましょう。 
 `pages/page1.vue`、`pages/page2/index.vue`のどちらでもルーティングされることを確認してください。  
-Nuxt.js(Vue.js?)ではファイル名でルーティングしてくれます。便利ですね！
+Nuxt.js([Vue Router](https://router.vuejs.org/ja/)の機能)ではファイル名でルーティングしてくれます。便利ですね！
 * http://localhost:3000/
 * http://localhost:3000/page1
 * http://localhost:3000/page2  
@@ -93,7 +93,7 @@ Nuxt.js(Vue.js?)ではファイル名でルーティングしてくれます。�
 毎回URLで遷移するのも大変なので、ナビゲーションバーを作りましょう。  
 まず、`components`に`NavBar.vue`を追加します。
 
-**components\NavBar.vue**
+* **components\NavBar.vue**
 ```vue
 <template>
   <div>
@@ -106,7 +106,7 @@ Nuxt.js(Vue.js?)ではファイル名でルーティングしてくれます。�
 ```
 
 次に`layouts/default.vue`を修正し、`NavBar.vue`と紐付けを行います。  
-**layouts/default.vue**
+* **layouts/default.vue**
 ```vue
 <template>
   <div id="app">
@@ -144,7 +144,7 @@ Nuxt.js(Vue.js?)ではファイル名でルーティングしてくれます。�
 [これ](https://vuetifyjs.com/ja/components/toolbars)なんかいいですね、`components\NavBar.vue`に適応してみましょう。
 （公式のサンプルとは何か違いますが、今は気にしなくていいです）
 
-**components\NavBar.vue**
+* **components\NavBar.vue**
 ```vue
 <template>
   <v-toolbar color="cyan lighten-4">
@@ -165,7 +165,7 @@ Nuxt.js(Vue.js?)ではファイル名でルーティングしてくれます。�
 ![](https://github.com/NwHub/pfr_vue_tutorial/blob/master/img/lesson_01/prf_vue_lesson_040.png)
 次はページの文字のスタイルを変えてみます。  
 
-**pages/index.vue**
+* **pages/index.vue**
 ```vue
 <template>
   <div>
@@ -173,7 +173,7 @@ Nuxt.js(Vue.js?)ではファイル名でルーティングしてくれます。�
   </div>
 </template>
 ```
-**pages/page1.vue**
+* **pages/page1.vue**
 ```vue
 <template>
   <div>
@@ -181,7 +181,7 @@ Nuxt.js(Vue.js?)ではファイル名でルーティングしてくれます。�
   </div>
 </template>
 ```
-**pages/page2/index.vue**
+* **pages/page2/index.vue**
 ```vue
 <template>
   <div>
