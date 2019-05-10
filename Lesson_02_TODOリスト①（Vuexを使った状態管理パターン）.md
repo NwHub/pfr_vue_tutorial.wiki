@@ -86,15 +86,39 @@ new Vuex.Store({
 ```vue
 <template>
   <div>
-    Index
+    <p class="text-xs-center display-3 font-weight-medium">Index</p>
+    <br />
+    <h1>
+    <button @click="execIncrement">Count Up</button>
+    <br />
+    Nomal {{ nomal }} &nbsp; PlusOne {{ plusOne }}
+    </h1>
   </div>
 </template>
+
+<script>
+export default {
+  computed: {
+    nomal () {
+      return this.$store.state.counter
+    },
+    plusOne () {
+      return this.$store.getters.counterPlusOne
+    }
+  },
+  methods: {
+    execIncrement () {
+      this.$store.commit('increment')
+    }
+  }
+}
+</script>
 ```
 **pages/page1.vue**
 ```vue
 <template>
   <div>
-    <p class="text-xs-center display-3 font-weight-medium">Index</p>
+    <p class="text-xs-center display-3 font-weight-medium">Page1</p>
     <br />
     <h1>
     <button @click="execIncrement">Count Up</button>
@@ -293,3 +317,6 @@ export default {
 }
 </script>
 ```
+
+お察しのとおりデザインのセンスは０です。 
+
