@@ -168,26 +168,27 @@ Nuxt.js(Vue.js?)ではファイル名でルーティングしてくれます。�
 **pages/index.vue**
 ```vue
 <template>
-  <div class="text-xs-center display-3 font-weight-medium">
-    Index
+  <div>
+    <p class="text-xs-center display-3 font-weight-medium">Index</p>
   </div>
 </template>
 ```
 **pages/page1.vue**
 ```vue
 <template>
-  <div class="text-xs-center display-3 font-weight-medium">
-    Page1
+  <div>
+    <p class="text-xs-center display-3 font-weight-medium">Page1</p>
   </div>
 </template>
 ```
 **pages/page2/index.vue**
 ```vue
 <template>
-  <div class="text-xs-center display-3 font-weight-medium">
-    Page2
+  <div>
+    <p class="text-xs-center display-3 font-weight-medium">Page2</p>
   </div>
 </template>
+
 ```
 
 アクセスしてみましょう、見違えましたね！  
