@@ -169,3 +169,152 @@ export default {
 }
 </script>
 ```
+
+それではアクセスしてみましょう。
+
+！画像
+
+かなりすっきりしましたね。  
+ところで`pages/todo.vue`にカウンターは必要ですかね？  
+別にいらないので消してしまいましょう。
+
+* **pages/todo.vue**
+```vue
+<template>
+  <dev>
+    <p class="text-xs-center display-3 font-weight-medium">
+      Todo
+    </p>
+    <v-layout row>
+      <v-flex xs12 sm6 offset-sm3>
+        <v-card>
+
+          <v-subheader>
+            Your Life
+          </v-subheader>
+
+          <v-list two-line>
+            <dev v-for="(todoData, index) in todoDatas">
+
+              <v-divider></v-divider>
+
+              <v-list-tile>
+                <v-list-tile-avatar>
+                  {{ index }}
+                </v-list-tile-avatar>
+
+                <v-list-tile-content>
+                  <v-list-tile-title><p class="title">{{ todoData.content }}</p></v-list-tile-title>
+                  <v-list-tile-sub-title>{{ todoData.created }}</v-list-tile-sub-title>
+                </v-list-tile-content>
+              </v-list-tile>
+
+            </dev>
+
+          </v-list>
+        </v-card>
+      </v-flex>
+    </v-layout>
+  </dev>
+</template>
+
+<script>
+export default {
+  computed: {
+    todoDatas () {
+      return this.$store.state.todo.list
+    
+  }
+}
+</script>
+```
+
+いいですね！
+！画像
+
+さて、急にこんなことを言われたとします。  
+  
+「Page2画面はCountUpボタンは不要で、カウンターを表示するだけにしろ」  
+  
+どう対応すればよいでしょうか？
+いくつか対応方法はありますが、こうゆうやり方はどうでしょうか。
+
+`components/ui/CounterButton.vue`、`components/ui/CounterView.vue`を追加して、`components/ui/CounterContainer.vue`を修正します。
+
+* **components/ui/CounterButton.vue**
+```Vue
+<template>
+  <div>
+    <div class="text-xs-center">
+      <v-btn large color="yellow accent-1" @click="execIncrement">Count Up</v-btn>
+    </div>
+  </div>
+</template>
+
+<script>
+export default {
+  methods: {
+    execIncrement () {
+      this.$store.commit('increment')
+    }
+  }
+}
+</script>
+```
+
+* **components/ui/CounterView.vue**
+```Vue
+<template>
+  <div>
+    <v-container grid-list-xl>
+      <v-layout row justify-center>
+        <v-flex xs3>
+          <v-card dark color="primary">
+            <v-card-text>Nomal {{ nomal }}</v-card-text>
+          </v-card>
+        </v-flex>
+        <v-flex xs3>
+          <v-card color="primary">
+            <v-card-text>PlusOne {{ plusOne }}</v-card-text>
+          </v-card>
+        </v-flex>
+      </v-layout>
+    </v-container>
+  </div>
+</template>
+
+<script>
+export default {
+  computed: {
+    nomal () {
+      return this.$store.state.counter
+    },
+    plusOne () {
+      return this.$store.getters.counterPlusOne
+    }
+  }
+}
+</script>
+```
+
+* **components/ui/CounterContainer.vue**
+```Vue
+<template>
+  <div>
+    <CounterButton />
+    <CounterView />
+  </div>
+</template>
+
+<script>
+import CounterButton from "~/components/ui/CounterButton.vue";
+import CounterView from "~/components/ui/CounterView.vue";
+
+export default {
+  components: {
+    CounterButton,
+    CounterView
+  }
+}
+</script>
+```
