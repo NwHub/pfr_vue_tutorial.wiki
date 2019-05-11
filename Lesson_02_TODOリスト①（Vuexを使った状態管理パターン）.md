@@ -118,7 +118,7 @@ export default {
 }
 </script>
 ```
-**pages/page1.vue**
+* **pages/page1.vue**
 ```vue
 <template>
   <div>
@@ -150,7 +150,7 @@ export default {
 }
 </script>
 ```
-**pages/page2/index.vue**
+* **pages/page2/index.vue**
 ```vue
 <template>
   <div>
@@ -162,7 +162,6 @@ export default {
     Nomal {{ nomal_a }} &nbsp; PlusOne {{ plusOne_a }}
     </h1>
   </div>
-
 </template>
 
 <script>
@@ -233,7 +232,7 @@ export default {
 </script>
 ```
 
-**pages/page1.vue**
+* **pages/page1.vue**
 ```vue
 <template>
   <div>
@@ -277,7 +276,7 @@ export default {
 </script>
 ```
 
-**pages/page2/index.vue**
+* **pages/page2/index.vue**
 ```vue
 <template>
   <div>
@@ -328,7 +327,7 @@ export default {
 とりあえず、`store/todo.js`のデータを表示する画面を追加します。  
 `pages/todo.vue`を作成しましょう、そして`components\NavBar.vue`にリンクを追加するのです。
 
-**pages/todo.vue**
+* **pages/todo.vue**
 ```vue
 <template>
   <dev>
@@ -361,6 +360,7 @@ export default {
         <span>{{ index }}</span>&nbsp;<span>{{ todoData.content }}</span>&nbsp;<span>{{ todoData.created }}</span>
       </li>
     </ul>
+    <!--  -->
 
   </dev>
 </template>
@@ -409,7 +409,7 @@ export default {
 
 
 恒例のお楽しみタイムです！
-**pages/todo.vue**
+* **pages/todo.vue**
 ```vue
 <template>
   <dev>
