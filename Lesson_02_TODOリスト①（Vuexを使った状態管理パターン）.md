@@ -504,6 +504,14 @@ export default {
 </script>
 ```
 
-|![](https://github.com/NwHub/pfr_vue_tutorial/blob/master/img/lesson_02/prf_vue_lesson_0４0.png)|
+ブラボー！
+
+|![](https://github.com/NwHub/pfr_vue_tutorial/blob/master/img/lesson_02/prf_vue_lesson_040.png)|
 |:-:|
+
+
+
+ここまでソースを以下に上げておきます。  
+[Lesson_02/prf_vue_lesson](https://github.com/NwHub/pfr_vue_tutorial/tree/master/Lesson_02/prf_vue_lesson)
+
 
