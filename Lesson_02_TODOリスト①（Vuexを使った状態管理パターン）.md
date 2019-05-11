@@ -3,8 +3,12 @@ Lesson_02〜03でTODOリストを作ろうと思います。
 その前にVuexによる状態管理パターンの説明をします。
 Vuex は Vue.js アプリケーションのための 状態管理パターン + ライブラリです。
 
-状態管理パターンとは、細かい説明は公式を見てもらうとして、
+状態管理パターンとは、細かい説明は[公式](https://vuex.vuejs.org/ja/)を見てもらうとして、
 ざっくり言ってしまうと、メモリ上で行うデータの保存の手法です。
+
+公式にも書いてありますが、Vuexの使用は必須ではありません。
+しかし、アプリの規模が大きくなった場合には導入せざるおえないとおもいます。
+なにより、**ネット上のサンプルコードのほとんどがVuexを使用しています**サンプルコードを読めるようになるためにVuexを取り入れたいと思います。
 
 案ずるより産むが易しというので実際にやってみます。
 
@@ -351,6 +355,7 @@ export default {
       </v-layout>
     </v-container>
 
+    <!-- ここが肝 -->
     <ul>
       <li v-for="(todoData, index) in todoDatas">
         <span>{{ index }}</span>&nbsp;<span>{{ todoData.content }}</span>&nbsp;<span>{{ todoData.created }}</span>
@@ -394,6 +399,9 @@ export default {
       <v-btn flat nuxt-link to="/">Index</v-btn>
       <v-btn flat nuxt-link to="/page1">Page1</v-btn>
       <v-btn flat nuxt-link to="/page2">Page2</v-btn>
+      <!-- 追加 ここから -->
+      <v-btn flat nuxt-link to="/todo">Todo</v-btn>
+      <!-- 追加 ここまで -->
     </v-toolbar-items>
   </v-toolbar>
 </template>
