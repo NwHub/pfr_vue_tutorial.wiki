@@ -1,7 +1,7 @@
 残念なお知らせです。Lesson_03はTODOの制作はほとんど進みません。  
 しかし、中々わくわくする内容になると思います！
 
-Lesson_02で作成したアプリですが、カウンター部分が冗長だと思いませんか？  
+Lesson_02で作成したアプリですが、カウンター部分のコードが冗長的だと思いませんか？  
 Nuxtでは再利用可能な処理はコンポーネント化できる機能があります。
 
 カウンター部分を抜き出した`components/ui/CounterContainer.vue`を作成しましょう。
@@ -236,7 +236,7 @@ export default {
   
 「Page2画面はCountUpボタンは不要で、カウンターを表示するだけにしろ」  
   
-どう対応すればよいでしょうか？
+どう対応すればよいでしょうか？  
 いくつか対応方法はありますが、こうゆうやり方はどうでしょうか。
 
 `components/ui/CounterButton.vue`、`components/ui/CounterView.vue`を追加して、`components/ui/CounterContainer.vue`を修正します。
