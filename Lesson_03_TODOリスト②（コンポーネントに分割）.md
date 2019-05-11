@@ -342,8 +342,9 @@ export default {
 </script>
 ```
 
-クソ野郎の要求にスマートに対応してやりました！  
-|![](https://github.com/NwHub/pfr_vue_tutorial/blob/master/img/lesson_03/prf_vue_lesson_010.png)|
+クソ野郎の要求にスマートに対応してやりました！
+
+|![](https://github.com/NwHub/pfr_vue_tutorial/blob/master/img/lesson_03/prf_vue_lesson_030.png)|
 |:-:|
 
 このように適度にコンポーネントに分割することで、コードを綺麗に保つことが出来ます。  
