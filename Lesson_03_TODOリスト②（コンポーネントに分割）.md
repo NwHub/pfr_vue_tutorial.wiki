@@ -1,9 +1,9 @@
 残念なお知らせです。Lesson_03はTODOの制作はほとんど進みません。  
-しかし、中々わくわくする内容になると思います！
-
+しかし、中々わくわくする内容になると思います！  
+  
 Lesson_02で作成したアプリですが、カウンター部分のコードが冗長的だと思いませんか？  
-Nuxtでは再利用可能な処理はコンポーネント化できる機能があります。
-
+Nuxtでは再利用可能な処理はコンポーネント化できる機能があります。  
+  
 カウンター部分を抜き出した`components/ui/CounterContainer.vue`を作成しましょう。
 
 * **components/ui/CounterContainer.vue**
@@ -170,11 +170,12 @@ export default {
 </script>
 ```
 
-それではアクセスしてみましょう。
+それではアクセスしてみましょう。画面が変わっていないことを確認してください。
 
-！画像
+|![](https://github.com/NwHub/pfr_vue_tutorial/blob/master/img/lesson_03/prf_vue_lesson_010.png)|
+|:-:|
 
-かなりすっきりしましたね。  
+画面を変えずにコードがすっきりしましたね。  
 ところで`pages/todo.vue`にカウンターは必要ですかね？  
 別にいらないので消してしまいましょう。
 
@@ -230,7 +231,9 @@ export default {
 ```
 
 いいですね！
-！画像
+
+|![](https://github.com/NwHub/pfr_vue_tutorial/blob/master/img/lesson_02/prf_vue_lesson_020.png)|
+|:-:|
 
 さて、急にこんなことを言われたとします。  
   
@@ -340,6 +343,12 @@ export default {
 </script>
 ```
 
+クソ野郎の要求にスマートに対応してやりました！  
+|![](https://github.com/NwHub/pfr_vue_tutorial/blob/master/img/lesson_03/prf_vue_lesson_010.png)|
+|:-:|
+
 このように適度にコンポーネントに分割することで、コードを綺麗に保つことが出来ます。  
 しかし、どの単位でコンポーネントにするかの正解はありません、ケースバイケースってやつです。  
-
+  
+ここまでソースを以下に上げておきます。  
+[Lesson_03/prf_vue_lesson](https://github.com/NwHub/pfr_vue_tutorial/tree/master/Lesson_03/prf_vue_lesson)
