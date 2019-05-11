@@ -224,7 +224,6 @@ export default {
   computed: {
     todoDatas () {
       return this.$store.state.todo.list
-    
   }
 }
 </script>
