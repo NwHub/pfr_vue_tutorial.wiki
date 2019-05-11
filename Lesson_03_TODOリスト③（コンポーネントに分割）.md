@@ -318,3 +318,28 @@ export default {
 }
 </script>
 ```
+
+もうわかったと思いますが、`pages/page2/index.vue`で`components/ui/CounterView.vue`を読み込むように修正しましょう！
+* **pages/page2/index.vue**
+```vue
+<template>
+  <div>
+    <p class="text-xs-center display-3 font-weight-medium">Page2</p>
+    <CounterView />
+  </div>
+</template>
+
+<script>
+import CounterView from "~/components/ui/CounterView.vue";
+
+export default {
+  components: {
+    CounterView
+  }
+}
+</script>
+```
+
+このように適度にコンポーネントに分割することで、コードを綺麗に保つことが出来ます。  
+しかし、どの単位でコンポーネントにするかの正解はありません、ケースバイケースってやつです。  
+
