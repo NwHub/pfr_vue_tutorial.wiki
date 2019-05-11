@@ -29,13 +29,19 @@ $ npm run dev
 
 `http://localhost:3000/`に接続して以下の画面が表示されればOKです。  
 `conlrol+c`でサーバを停止しましょう。  
-![](https://github.com/NwHub/pfr_vue_tutorial/blob/master/img/lesson_01/prf_vue_lesson_010.png)
+
+
+|![](https://github.com/NwHub/pfr_vue_tutorial/blob/master/img/lesson_01/prf_vue_lesson_010.png)|
+|:-:|
+
 
 ## Nuxt.jsの画面構成について
 それはここで説明するには膨大すぎます。（というか当方も良く分かってない）  
 英語のページですが、かなり端的に説明されている画像がありました。（[Free Nuxt.js Tutorial — Vue Mastery Course](https://medium.com/vue-mastery/free-nuxt-js-tutorial-creating-an-app-1a531bc6045)）  
 とりあえずこの画像を理解して貰えばよいです。  
-![](https://cdn-images-1.medium.com/max/800/0*OoR8J9bswCpE6WWU.jpg)
+
+|![](https://cdn-images-1.medium.com/max/800/0*OoR8J9bswCpE6WWU.jpg)|
+|:-:|
 
 
 ## 画面を作ってみよう
@@ -87,7 +93,9 @@ Nuxt.js([Vue Router](https://router.vuejs.org/ja/)の機能)ではファイル�
 * http://localhost:3000/page1
 * http://localhost:3000/page2  
 
-![](https://github.com/NwHub/pfr_vue_tutorial/blob/master/img/lesson_01/prf_vue_lesson_020.png)
+|![](https://github.com/NwHub/pfr_vue_tutorial/blob/master/img/lesson_01/prf_vue_lesson_020.png)|
+|:-:|
+
 
 ## ナビゲーションバーを作ろう
 毎回URLで遷移するのも大変なので、ナビゲーションバーを作りましょう。  
@@ -125,8 +133,12 @@ Nuxt.js([Vue Router](https://router.vuejs.org/ja/)の機能)ではファイル�
 ```
 
 さあ、画面を確認しましょう！
-ナビゲーションバーで遷移ができればOKです！  
-![](https://github.com/NwHub/pfr_vue_tutorial/blob/master/img/lesson_01/prf_vue_lesson_030.png)
+ナビゲーションバーで遷移ができればOKです！
+
+|![](https://github.com/NwHub/pfr_vue_tutorial/blob/master/img/lesson_01/prf_vue_lesson_030.png)|
+|:-:|
+
+
 
 サーバーを再起動しなくても、変更が反映されたことに気づいたでしょうか？  
 基本的に立上げっぱなしで開発ができます、便利ですね！  
@@ -162,7 +174,11 @@ Nuxt.js([Vue Router](https://router.vuejs.org/ja/)の機能)ではファイル�
 ```
 
 画面を確認してみましょう。中々いいですね。  
-![](https://github.com/NwHub/pfr_vue_tutorial/blob/master/img/lesson_01/prf_vue_lesson_040.png)
+
+|![](https://github.com/NwHub/pfr_vue_tutorial/blob/master/img/lesson_01/prf_vue_lesson_040.png)|
+|:-:|
+
+
 次はページの文字のスタイルを変えてみます。  
 
 * **pages/index.vue**
@@ -192,7 +208,11 @@ Nuxt.js([Vue Router](https://router.vuejs.org/ja/)の機能)ではファイル�
 ```
 
 アクセスしてみましょう、見違えましたね！  
-![](https://github.com/NwHub/pfr_vue_tutorial/blob/master/img/lesson_01/prf_vue_lesson_050.png)  
+
+|![](https://github.com/NwHub/pfr_vue_tutorial/blob/master/img/lesson_01/prf_vue_lesson_050.png)|
+|:-:|
+
+  
 
 ここまでソースを以下に上げておきます。  
 [Lesson_01/prf_vue_lesson](https://github.com/NwHub/pfr_vue_tutorial/tree/master/Lesson_01/prf_vue_lesson)
