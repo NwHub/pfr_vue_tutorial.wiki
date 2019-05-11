@@ -186,8 +186,9 @@ export default {
 `npm run dev`でサーバーを起動してアクセスしてみましょう。
 「Count Up」を押したり、ページ遷移してみてください、画面を跨いでデータが保存されていることが確認できるはずです。 
 
-![](https://github.com/NwHub/pfr_vue_tutorial/blob/master/img/lesson_0２/prf_vue_lesson_010.png)
-![](https://github.com/NwHub/pfr_vue_tutorial/blob/master/img/lesson_02/prf_vue_lesson_010.png)
+
+|![](https://github.com/NwHub/pfr_vue_tutorial/blob/master/img/lesson_02/prf_vue_lesson_010.png)|
+|:-:|
 
 おっと、画面がダサいままでしたね！  
 * **pages/index.vue**
@@ -323,7 +324,12 @@ export default {
 </script>
 ```
 
-アクセスしてみましょう！・・・・・お察しのとおりデザインのセンスは０です。
+アクセスしてみましょう！
+
+|![](https://github.com/NwHub/pfr_vue_tutorial/blob/master/img/lesson_02/prf_vue_lesson_020.png)|
+|:-:|
+
+・・・・・お察しのとおりデザインのセンスは０です。
 
 ## TODO画面の作成
 とりあえず、`store/todo.js`のデータを表示する画面を追加します。  
@@ -409,8 +415,13 @@ export default {
 </template>
 ``` 
 
+TODO画面を確認しましょう。
 
-恒例のお楽しみタイムです！
+|![](https://github.com/NwHub/pfr_vue_tutorial/blob/master/img/lesson_02/prf_vue_lesson_030.png)|
+|:-:|
+
+
+そして恒例のお楽しみタイムです！
 * **pages/todo.vue**
 ```vue
 <template>
@@ -492,3 +503,7 @@ export default {
 }
 </script>
 ```
+
+|![](https://github.com/NwHub/pfr_vue_tutorial/blob/master/img/lesson_02/prf_vue_lesson_0４0.png)|
+|:-:|
+
