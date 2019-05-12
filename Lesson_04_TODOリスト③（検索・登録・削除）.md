@@ -1,6 +1,6 @@
 Lesson_04ではいよいよTODOに必要な機能を追加していきます。
 
-## 登録機能を追加しましょう。
+## 登録機能を追加しましょう
 では、`store/todo.js`、`pages/todo.vue`を修正しましょう。
 
 * **store/todo.js**
@@ -12,7 +12,7 @@ export const state = () => ({
   ]
 })
 
-// 追加　ここから
+// 【追加】
 export const mutations = {
   add (state, text) {
       var d = new Date();
@@ -28,7 +28,7 @@ export const mutations = {
       })
   }
 }
-// 追加　ここまで
+// 【追加】
 ```
 
 * **pages/todo.vue**
@@ -39,16 +39,6 @@ export const mutations = {
       Todo
     </p>
 
-    <v-form>
-      <v-container>
-        <v-layout row wrap>
-          <v-flex xs12 sm6 offset-sm3>
-            <v-text-field label="search" outline name="findContent" v-model="findContent" />
-          </v-flex>
-        </v-layout>
-      </v-container>
-    </v-form>
-
     <v-layout row>
       <v-flex xs12 sm6 offset-sm3>
         <v-card>
@@ -57,16 +47,12 @@ export const mutations = {
             Your Life
           </v-subheader>
 
-          <v-container>
-            <v-layout row wrap>
-              <v-flex sm10>
-                <v-text-field label="todo?" outline name="inputContent" v-model="inputContent" />
-              </v-flex>
-              <v-flex>
-                <v-btn @click="addTodo()">Add</v-btn>
-              </v-flex>
-            </v-layout>
-          </v-container>
+<!-- 【追加】 -->
+          <div>
+            <input label="todo?" outline name="inputContent" v-model="inputContent" />
+            <button @click="addTodo()">Add</button>
+          </div>
+<!-- 【追加】 -->
 
           <v-list two-line>
             <div v-for="(todoData, index) in todoDatas">
@@ -82,7 +68,129 @@ export const mutations = {
                   <v-list-tile-title><p class="title">{{ todoData.content }}</p></v-list-tile-title>
                   <v-list-tile-sub-title>{{ todoData.created }}</v-list-tile-sub-title>
                 </v-list-tile-content>
-                <v-btn @click="doneTodo(todoData)">Done</v-btn>
+              </v-list-tile>
+
+            </div>
+
+          </v-list>
+        </v-card>
+      </v-flex>
+    </v-layout>
+  </div>
+</template>
+
+<script>
+export default {
+  // 【追加】
+  data () {
+    return {
+      inputContent: '',
+    }
+  },
+  // 【追加】
+
+  computed: {
+    todoDatas () {
+      return this.$store.state.todo.list
+    }
+  }
+
+  // 【追加】
+  ,
+  methods: {
+    addTodo () {
+      this.$store.commit('todo/add', this.inputContent);
+      this.inputContent = '';
+    },
+  }
+  // 【追加】
+}
+</script>
+```
+
+`Add`で入力されたデータが追加されることを確認してください。
+！画像
+
+
+## 削除機能を追加しましょう
+削除です。
+
+* **store/todo.js**
+```Vue
+export const state = () => ({
+  list: [
+         {content: 'hogehoge', created: '2019-03-31 15:30'},
+         {content: 'fugafuga', created: '2019-03-31 16:00'}
+  ]
+})
+
+export const mutations = {
+  add (state, text) {
+      var d = new Date();
+      var fmt = d.getFullYear()
+                  + '-' + ('00' + (d.getMonth() + 1)).slice(-2)
+                  + '-' + ('00' + d.getDate()).slice(-2)
+                  + ' ' + ('00' + d.getHours()).slice(-2)
+                  + ':' + ('00' + d.getMinutes()).slice(-2);
+      state.list.push({
+          content: text,
+          created: fmt,
+          done: false,
+      })
+  }
+  // 【追加】
+  ,
+  remove (state, todo) {
+    // 合致した配列を詰めつつ削除
+    // https://developer.mozilla.org/ja/docs/Web/JavaScript/Reference/Global_Objects/String/indexOf
+    // https://developer.mozilla.org/ja/docs/Web/JavaScript/Reference/Global_Objects/Array/splice
+    state.list.splice(state.list.indexOf(todo), 1)
+  }
+  // 【追加】
+
+}
+```
+
+* **pages/todo.vue**
+```vue
+<template>
+  <div>
+    <p class="text-xs-center display-3 font-weight-medium">
+      Todo
+    </p>
+
+    <v-layout row>
+      <v-flex xs12 sm6 offset-sm3>
+        <v-card>
+
+          <v-subheader>
+            Your Life
+          </v-subheader>
+
+          <div>
+            <input label="todo?" outline name="inputContent" v-model="inputContent" />
+            <button @click="addTodo()">Add</button>
+          </div>
+
+          <v-list two-line>
+            <div v-for="(todoData, index) in todoDatas">
+
+              <v-divider></v-divider>
+
+              <v-list-tile>
+                <v-list-tile-avatar>
+                  {{ index }}
+                </v-list-tile-avatar>
+
+                <v-list-tile-content>
+                  <v-list-tile-title><p class="title">{{ todoData.content }}</p></v-list-tile-title>
+                  <v-list-tile-sub-title>{{ todoData.created }}</v-list-tile-sub-title>
+
+                  <!-- 【追加】 -->
+                  <button @click="doneTodo(todoData)">Done</button>
+                  <!-- 【追加】 -->
+
+                </v-list-tile-content>
               </v-list-tile>
 
             </div>
@@ -99,30 +207,31 @@ export default {
   data () {
     return {
       inputContent: '',
-      findContent: '',
     }
   },
+
   computed: {
     todoDatas () {
-      // 納得感がない、調査中
-      return this.$store.getters['todo/filterList'](this.findContent);
+      return this.$store.state.todo.list
     }
   },
+
   methods: {
     addTodo () {
       this.$store.commit('todo/add', this.inputContent);
       this.inputContent = '';
     },
+
+    // 【追加】
     doneTodo (todo) {
       this.$store.commit('todo/remove', todo);
     }
+    // 【追加】
+    
   }
 }
 </script>
 ```
-
-
-
 
 
 
