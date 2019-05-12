@@ -526,15 +526,14 @@ export default {
 }
 </script>
 ```
+これでようやくTODOリストが完成です。  
+お疲れ様でした!
 
 |![](https://github.com/NwHub/pfr_vue_tutorial/blob/master/img/lesson_04/prf_vue_lesson_040.png)|
 |:-:|
 
-これでようやくTODOリストが完成です。  
-お疲れ様でした!
   
-
-
+  
 ここまでソースを以下に上げておきます。  
 [Lesson_04/prf_vue_lesson](https://github.com/NwHub/pfr_vue_tutorial/tree/master/Lesson_04/prf_vue_lesson)
 
