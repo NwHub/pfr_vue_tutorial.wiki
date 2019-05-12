@@ -31,6 +31,7 @@ export const mutations = {
 // 【追加】
 ```
 
+`data()`で定義した値に、`v-model`で双方向バインデング？をしています。
 * **pages/todo.vue**
 ```vue
 <template>
