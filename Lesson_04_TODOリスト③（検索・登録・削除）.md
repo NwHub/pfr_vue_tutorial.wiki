@@ -110,7 +110,9 @@ export default {
 ```
 
 `Add`で入力されたデータが追加されることを確認してください。
-！画像
+
+|![](https://github.com/NwHub/pfr_vue_tutorial/blob/master/img/lesson_04/prf_vue_lesson_010.png)|
+|:-:|
 
 
 ## 削除機能を追加しましょう
@@ -235,6 +237,10 @@ export default {
 ```
 
 `Done`で消えることを確認しましょう。
+
+
+|![](https://github.com/NwHub/pfr_vue_tutorial/blob/master/img/lesson_04/prf_vue_lesson_020.png)|
+|:-:|
 
 
 ## 検索機能を追加しましょう
@@ -376,6 +382,13 @@ export default {
 </script>
 ```
 
+アクセスしてみましょう！  
+これで、TODOリストに必要な機能は揃いました！
+
+|![](https://github.com/NwHub/pfr_vue_tutorial/blob/master/img/lesson_04/prf_vue_lesson_030.png)|
+|:-:|
+
+
 さぁ、いつもです
 * **store/todo.js**
 ```Vue
@@ -513,3 +526,10 @@ export default {
 }
 </script>
 ```
+
+|![](https://github.com/NwHub/pfr_vue_tutorial/blob/master/img/lesson_04/prf_vue_lesson_040.png)|
+|:-:|
+
+これでようやくTODOリストが完成です。  
+お疲れ様でした。
+
