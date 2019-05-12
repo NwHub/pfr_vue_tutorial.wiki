@@ -114,7 +114,7 @@ export default {
 * **pages/todo.vue**
 ```vue
 <template>
-  <dev>
+  <div>
     <p class="text-xs-center display-3 font-weight-medium">
       Todo
     </p>
@@ -130,7 +130,7 @@ export default {
           </v-subheader>
 
           <v-list two-line>
-            <dev v-for="(todoData, index) in todoDatas">
+            <div v-for="(todoData, index) in todoDatas">
 
               <v-divider></v-divider>
 
@@ -145,13 +145,13 @@ export default {
                 </v-list-tile-content>
               </v-list-tile>
 
-            </dev>
+            </div>
 
           </v-list>
         </v-card>
       </v-flex>
     </v-layout>
-  </dev>
+  </div>
 </template>
 
 <script>
@@ -182,7 +182,7 @@ export default {
 * **pages/todo.vue**
 ```vue
 <template>
-  <dev>
+  <div>
     <p class="text-xs-center display-3 font-weight-medium">
       Todo
     </p>
@@ -195,7 +195,7 @@ export default {
           </v-subheader>
 
           <v-list two-line>
-            <dev v-for="(todoData, index) in todoDatas">
+            <div v-for="(todoData, index) in todoDatas">
 
               <v-divider></v-divider>
 
@@ -210,13 +210,13 @@ export default {
                 </v-list-tile-content>
               </v-list-tile>
 
-            </dev>
+            </div>
 
           </v-list>
         </v-card>
       </v-flex>
     </v-layout>
-  </dev>
+  </div>
 </template>
 
 <script>
