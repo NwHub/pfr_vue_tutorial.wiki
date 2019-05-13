@@ -88,7 +88,7 @@ lt.vue pages/index.vue pages/inspire.vue
 
 `npm run dev`でサーバーを起動してアクセスしてみましょう。 
 `pages/page1.vue`、`pages/page2/index.vue`のどちらでもルーティングされることを確認してください。  
-Nuxt.js([Vue Router](https://router.vuejs.org/ja/)の機能)ではファイル名でルーティングしてくれます。便利ですね！
+Nuxt.js([Vue Router](https://router.vuejs.org/ja/)の機能)ではファイル名やディレクトリ名でルーティングしてくれます。便利ですね！
 * http://localhost:3000/
 * http://localhost:3000/page1
 * http://localhost:3000/page2  
