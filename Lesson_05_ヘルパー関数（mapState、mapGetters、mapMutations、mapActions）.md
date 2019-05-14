@@ -115,4 +115,9 @@ export default {
 
 動きましたね、はい くだらないー
 
+  
+  
+ここまでソースを以下に上げておきます。  
+[Lesson_05/prf_vue_lesson](https://github.com/NwHub/pfr_vue_tutorial/tree/master/Lesson_05/prf_vue_lesson)
+
 
