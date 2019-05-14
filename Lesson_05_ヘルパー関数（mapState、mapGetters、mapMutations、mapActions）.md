@@ -54,7 +54,7 @@ export default {
 </script>
 ```
 アクセスして問題ないことを確認しましょう。
-
+  
 `nomal`や`plusOne`の名前をstore関数名に合わせるとさらに省略できる。
 * **components/ui/CounterView.vue**
 ```vue
