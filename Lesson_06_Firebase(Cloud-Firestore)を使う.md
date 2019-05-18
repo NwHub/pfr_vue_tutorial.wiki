@@ -261,6 +261,8 @@ firebaseに読み書きする、`firebaseページ`を追加しましょう！
 </script>
 ```
 
+慣れたもんですね。
+
 |![](https://github.com/NwHub/pfr_vue_tutorial/blob/master/img/lesson_06/prf_vue_lesson_100.png)|
 |:-:|
 
