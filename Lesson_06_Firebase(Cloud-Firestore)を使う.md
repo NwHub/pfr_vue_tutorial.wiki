@@ -8,6 +8,29 @@ GoogleのFirebaseというmBaaS（mobile backend as a Service）を使えます�
 [Firebase](https://firebase.google.com/?hl=ja)
 
 ## Firebaseの設定
+
+|![](https://github.com/NwHub/pfr_vue_tutorial/blob/master/img/lesson_06/prf_vue_lesson_010.png)|
+|:-:|
+
+|![](https://github.com/NwHub/pfr_vue_tutorial/blob/master/img/lesson_06/prf_vue_lesson_020.png)|
+|:-:|
+
+|![](https://github.com/NwHub/pfr_vue_tutorial/blob/master/img/lesson_06/prf_vue_lesson_030.png)|
+|:-:|
+
+|![](https://github.com/NwHub/pfr_vue_tutorial/blob/master/img/lesson_06/prf_vue_lesson_040.png)|
+|:-:|
+
+|![](https://github.com/NwHub/pfr_vue_tutorial/blob/master/img/lesson_06/prf_vue_lesson_050.png)|
+|:-:|
+
+|![](https://github.com/NwHub/pfr_vue_tutorial/blob/master/img/lesson_06/prf_vue_lesson_060.png)|
+|:-:|
+
+|![](https://github.com/NwHub/pfr_vue_tutorial/blob/master/img/lesson_06/prf_vue_lesson_070.png)|
+|:-:|
+
+
 プロジェクト名
 
 （packages.jsonがあるディレクトリ）
