@@ -11,3 +11,5 @@ Lesson01〜Lesson05でネット上のサンプルが大体読めるようにな�
 
 * [Lesson_05_ヘルパー関数（mapState、mapGetters、mapMutations、mapActions）](https://github.com/NwHub/pfr_vue_tutorial/wiki/Lesson_05_%E3%83%98%E3%83%AB%E3%83%91%E3%83%BC%E9%96%A2%E6%95%B0%EF%BC%88mapState%E3%80%81mapGetters%E3%80%81mapMutations%E3%80%81mapActions%EF%BC%89)
 
+* [Lesson_06_Firebase(Cloud Firestore)を使う](https://github.com/NwHub/pfr_vue_tutorial/wiki/Lesson_06_Firebase(Cloud-Firestore)%E3%82%92%E4%BD%BF%E3%81%86)
+
