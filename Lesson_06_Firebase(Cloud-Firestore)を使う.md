@@ -204,4 +204,9 @@ firebaseに読み書きする、`firebaseページ`を追加しましょう！
 今回はここの内容をパクりました。  
 [Nuxt.js (v2), Firestore & SSR](https://medium.com/@pascalluther/nuxt-js-v2-firestore-ssr-938d8fb7d2b0)
 
+  
+ここまでソースを以下に上げておきます。  
+[Lesson_06/prf_vue_lesson](https://github.com/NwHub/pfr_vue_tutorial/tree/master/Lesson_06/prf_vue_lesson)
+
+
 
