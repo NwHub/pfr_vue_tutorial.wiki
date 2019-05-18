@@ -1,6 +1,13 @@
+Lesson06ではデータの永続化、平たく言うとDBに保存に挑戦します。  
+２年くらい前ならここで、MySQLやらSQLiteをインストールするところですが、時代は変わりました。
 
+GoogleのFirebaseというmBaaS（mobile backend as a Service）を使えます。  
+説明は省きますが、なんかデータベースやらホスティングサービスやらが利用できます、タダで。
+
+兎にも角にも登録しましょう！
 [Firebase](https://firebase.google.com/?hl=ja)
 
+## Firebaseの設定
 プロジェクト名
 
 （packages.jsonがあるディレクトリ）
