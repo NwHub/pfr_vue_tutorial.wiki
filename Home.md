@@ -17,6 +17,6 @@ Lesson01〜Lesson05でネット上のサンプルが大体読めるようにな�
 
 * ~[Lesson_08_真TODOリストの解説](https://github.com/NwHub/pfr_vue_tutorial/wiki/Lesson_08_%E7%9C%9FTODO%E3%83%AA%E3%82%B9%E3%83%88%E3%81%AE%E8%A7%A3%E8%AA%AC)~
 
-* ~[Lesson_09_FirebaseのHostingを使用する](https://github.com/NwHub/pfr_vue_tutorial/wiki/Lesson_09_Firebase%E3%81%AEHosting%E3%82%92%E4%BD%BF%E7%94%A8%E3%81%99%E3%82%8B)~
+* [Lesson_09_FirebaseのHostingを使用する](https://github.com/NwHub/pfr_vue_tutorial/wiki/Lesson_09_Firebase%E3%81%AEHosting%E3%82%92%E4%BD%BF%E7%94%A8%E3%81%99%E3%82%8B)
 
 
