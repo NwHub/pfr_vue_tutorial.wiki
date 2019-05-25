@@ -81,7 +81,7 @@ structured and when your data can be read from and written to.
 ? File database.rules.json already exists. Do you want to overwrite it with the Database Rules for prf-vue-test from the Firebase Console? (y/N)
 ```
 
-### `? What do you want to use as your public directory? (public)`これが大事な質問、`dist`と入力する
+### ? What do you want to use as your public directory? (public)　これが大事な質問、`dist`と入力する
 ```
 ? What do you want to use as your public directory? (public) dist
 ```
@@ -101,12 +101,15 @@ $ firebase deploy
 
 デプロイが成功すれば、接続先URLが表示されるので、アクセスしてください。
 
+|![](https://github.com/NwHub/pfr_vue_tutorial/blob/master/img/lesson_09/prf_vue_lesson_010.png)|
+|:-:|
 
 
 なんとWebサービスを作ってしまいました！  
 これにてtutorialは一旦完了です。お疲れ様でした。
 
 
-URL
-https://prf-vue-test.firebaseapp.com
+ここまでソースとデプロイしたURLを以下に上げておきます。  
+* [Lesson_09/prf_vue_lesson](https://github.com/NwHub/pfr_vue_tutorial/tree/master/Lesson_09/prf_vue_lesson)
+* URL：[https://prf-vue-test.firebaseapp.com](https://prf-vue-test.firebaseapp.com)
 
