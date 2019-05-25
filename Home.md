@@ -13,3 +13,10 @@ Lesson01〜Lesson05でネット上のサンプルが大体読めるようにな�
 
 * [Lesson_06_Firebase(Cloud Firestore)を使う](https://github.com/NwHub/pfr_vue_tutorial/wiki/Lesson_06_Firebase(Cloud-Firestore)%E3%82%92%E4%BD%BF%E3%81%86)
 
+* [Lesson_07_Firebase(Cloud Firestore)を使う](https://github.com/NwHub/pfr_vue_tutorial/wiki/Lesson_07_Firebase%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%9F%E7%9C%9FTODO%E3%83%AA%E3%82%B9%E3%83%88)
+
+* [Lesson_06_Firebase(Cloud Firestore)を使う](https://github.com/NwHub/pfr_vue_tutorial/wiki/Lesson_07_Firebase%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%9F%E7%9C%9FTODO%E3%83%AA%E3%82%B9%E3%83%88)
+
+* ~[Lesson_06_Firebase(Cloud Firestore)を使う](https://github.com/NwHub/pfr_vue_tutorial/wiki/Lesson_07_Firebase%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%9F%E7%9C%9FTODO%E3%83%AA%E3%82%B9%E3%83%88)~
+
+
