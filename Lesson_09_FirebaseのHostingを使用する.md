@@ -39,8 +39,7 @@ on? (Y/n)
 ```
 $ firebase init
 ```
-以下のメッセージと質問が表示されます。  
-spaceで`Database`と`Hosting`を選択します。（spaceが効かない場合は、多分日本語入力になっている）
+**? Which Firebase CLI features do you want to set up for this folder? Press Space to select features, then Enter to confirm your choices.** と質問されるので、spaceで`Database`と`Hosting`を選択します。（spaceが効かない場合は、多分日本語入力になっている）
 ```
      ######## #### ########  ######## ########     ###     ######  ########
      ##        ##  ##     ## ##       ##     ##  ##   ##  ##       ##
