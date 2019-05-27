@@ -199,7 +199,7 @@ export default {
       <v-btn large color="yellow accent-1" @click="execIncrement">Count Up</v-btn>
     </div>
     <v-container grid-list-xl>
-      <v-layout row justify-center v-bind="binding">
+      <v-layout row justify-center>
         <v-flex xs3>
           <v-card dark color="primary">
             <v-card-text>Nomal {{ nomal }}</v-card-text>
@@ -243,7 +243,7 @@ export default {
       <v-btn large color="yellow accent-1" @click="execIncrement">Count Up</v-btn>
     </div>
     <v-container grid-list-xl>
-      <v-layout row justify-center v-bind="binding">
+      <v-layout row justify-center>
         <v-flex xs3>
           <v-card dark color="primary">
             <v-card-text>Nomal {{ nomal }}</v-card-text>
@@ -287,7 +287,7 @@ export default {
       <v-btn large color="yellow accent-1" @click="execIncrement_a">Count Up</v-btn>
     </div>
     <v-container grid-list-xl>
-      <v-layout row justify-center v-bind="binding">
+      <v-layout row justify-center>
         <v-flex xs3>
           <v-card dark color="primary">
             <v-card-text>Nomal {{ nomal_a }}</v-card-text>
