@@ -39,6 +39,22 @@ Lesson02の「Vuexを使った状態管理パターン」ですが、今回のTO
 </template>
 
 ```
+firebase接続処理の作成
+* **repository/todo-repository.js**
+```javascript
+import {fireDb} from '~/plugins/firebase.js'
+
+const ref = fireDb.collection("test")
+
+export default {
+  get () {
+    return ref.doc("todo").get()
+  },
+  set (document) {
+    ref.doc("todo").set(document)
+  }
+}
+```
 
 それでは、`pages/real-todo.vue`を追加しましょう。
 
