@@ -457,7 +457,7 @@ TODO画面を確認しましょう。
           </v-subheader>
 
           <v-list two-line>
-            <div v-for="(todoData, index) in todoDatas">
+            <div v-for="(todoData, index) in todoDatas" :key="index">
 
               <v-divider></v-divider>
 
