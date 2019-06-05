@@ -20,7 +20,7 @@ export const state = () => ({
 
 export const getters = {
   counterPlusOne (state) {
-    state.counter + 1
+    return state.counter + 1
   }
 }
 
