@@ -164,7 +164,7 @@ export default {
   computed: {
     todoDatas () {
       return this.$store.state.todo.list
-    
+    }
   }
 }
 </script>
@@ -224,6 +224,7 @@ export default {
   computed: {
     todoDatas () {
       return this.$store.state.todo.list
+    }
   }
 }
 </script>
